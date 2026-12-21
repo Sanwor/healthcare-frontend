@@ -3,6 +3,8 @@ import Home from "./pages/Home.jsx";
 import Doctors from "./pages/Doctors.jsx";
 import DoctorDetails from "./pages/DoctorDetails.jsx";
 import Departments from "./pages/Departments.jsx";
+import Book from "./pages/Book.jsx";
+import MyAppointments from "./pages/MyAppointments.jsx";
 
 const links = [
   ["/", "Home"],
@@ -36,8 +38,8 @@ export default function App() {
           <Route path="/doctors" element={<Doctors />} />
           <Route path="/doctors/:id" element={<DoctorDetails />} />
           <Route path="/departments" element={<Departments />} />
-          <Route path="/book" element={<p>Booking form coming in 6B.</p>} />
-          <Route path="/appointments" element={<p>My Appointments coming in 6B.</p>} />
+          <Route path="/book" element={<Book />} />
+          <Route path="/appointments" element={<MyAppointments />} />
           <Route path="/about" element={<p>About page coming in 6C.</p>} />
           <Route path="/contact" element={<p>Contact page coming in 6C.</p>} />
           <Route path="*" element={<p>Page not found.</p>} />

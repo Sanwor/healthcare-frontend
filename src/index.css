@@ -56,3 +56,26 @@ a.dept:hover { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
   .header { padding: 12px; }
   .hero { padding: 24px 16px; }
 }
+
+/* Forms */
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 520px; }
+.field { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.field input, .field select, .field textarea {
+  padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; font-family: inherit; font-weight: 400;
+}
+.field small { font-weight: 400; }
+button:disabled, select:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Filters and tables */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; }
+.filters .input { margin-bottom: 16px; width: auto; flex: 1; min-width: 180px; }
+.table-wrap { overflow-x: auto; background: white; border-radius: 10px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+th { background: #f0f5f4; }
+
+/* Status colours */
+.status-pending { background: #fef3c7; color: #92400e; }
+.status-confirmed { background: #d1fae5; color: #065f46; }
+.status-cancelled { background: #fee2e2; color: #991b1b; }
+.status-completed { background: #dbeafe; color: #1e40af; }
